@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Using_Web_Audio_API",
+    "name": "Using the Web Audio API - MDN Web Docs",
+    "snippet": "The Web Audio API handles audio operations inside an audio context, and has been designed to allow modular routing. Missing: bilateral ear alternating",
+    "host_name": "developer.mozilla.org",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://stackoverflow.com/questions/28111136/web-audio-api-pan-audio-left-right-controlling-gain",
+    "name": "Web Audio API: Pan audio (left/right) + controlling gain - Stack Overflow",
+    "snippet": "I want to create a very basic AudioContext()-instance playing a sound either on the left or on the right channel. javascript - How to create very basic left/right equal power panning with ... How to have a different sound on each ear in js? - Stack Overflow More results from stackoverflow.com Missing: bilateral ear alternating",
+    "host_name": "stackoverflow.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://jordaneldredge.com/implementing-a-robust-web-audio-api-balance-node",
+    "name": "Implementing a Robust Web Audio API Balance Node - Jordan Eldredge",
+    "snippet": "Implements “balance” instead of “panning”. When balance is set all the way left, you hear only the left channel, rather than both channels in ... Missing: bilateral ear alternating",
+    "host_name": "jordaneldredge.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://fireship.dev/web-audio-api",
+    "name": "Introduction to the Web Audio API - Fireship",
+    "snippet": "The Web Audio API lets browsers generate, load, filter, and play audio using JavaScript. In this post, we'll build a synthesized sound board together.",
+    "host_name": "fireship.dev",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://medium.com/@apsue/web-audio-api-tone-js-and-making-music-in-the-browser-2a30a5500710",
+    "name": "Web Audio API, Tone.js, and making music in the browser - Medium",
+    "snippet": "The stereo panning node can be used to control the balance of the left and right speaker, so the listener will perceive a sound differently ... Missing: bilateral ear alternating",
+    "host_name": "medium.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=p0Fv9CX1FGc",
+    "name": "Web Audio API Tutorial - Build a Synthesizer and  - YouTube",
+    "snippet": "... Web Audio API, Javascript's native library for advanced audio processing tasks. Mithun gives a tutorial on how the API can be used to create ... Missing: bilateral left right ear alternating panning",
+    "host_name": "www.youtube.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Web_audio_spatialization_basics",
+    "name": "Web audio spatialization basics - Web APIs - MDN Web Docs - Mozilla",
+    "snippet": "There's also a StereoPannerNode designed to deal with the common use case of creating simple left and right stereo panning effects. Missing: bilateral ear alternating",
+    "host_name": "developer.mozilla.org",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://dev.to/snelson723/tonejs-and-the-web-audio-api-36cj",
+    "name": "Tone.js and the Web Audio API - DEV Community",
+    "snippet": "It is a built-in browser tool that allows developers to process and synthesize audio operations in an audio context. Missing: bilateral left ear alternating panning",
+    "host_name": "dev.to",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://codeandsound.wordpress.com/2015/04/08/implementing-binaural-hrtf-panner-node-with-web-audio-api",
+    "name": "Implementing Binaural (HRTF) Panner Node with Web Audio API",
+    "snippet": "In this post I'll show how to write a stereo panner that uses HRTF to position a mono source in 3D space. I'll implement it in JavaScript with the use of Web ... Missing: bilateral alternating",
+    "host_name": "codeandsound.wordpress.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://web.dev/articles/webaudio-intro",
+    "name": "Getting started with Web Audio API | Articles",
+    "snippet": "The Web Audio API is a high-level JavaScript API for processing and synthesizing audio in web applications.",
+    "host_name": "web.dev",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]
