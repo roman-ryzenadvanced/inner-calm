@@ -3,8 +3,10 @@
 import { useEffect, useRef, useState, useCallback } from 'react';
 import { useEMDRStore } from '@/lib/emdr-store';
 import { emdrEngine } from '@/lib/emdr-engine';
+import { useT } from '@/lib/i18n-context';
 
 export function TappingGuide() {
+  const { t } = useT();
   const { bpm, isSessionActive, isPaused, blsMode, currentStep, visualSpeed } = useEMDRStore();
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const tapRef = useRef<'left' | 'right'>('left');
@@ -60,7 +62,7 @@ export function TappingGuide() {
           <span className={`text-xs sm:text-sm font-medium transition-colors ${
             activeSide === 'left' ? 'text-violet-300' : 'text-slate-500'
           }`}>
-            Left
+            {t('left')}
           </span>
         </div>
 
@@ -70,7 +72,7 @@ export function TappingGuide() {
           }`}>
             🦋
           </div>
-          <span className="text-[10px] sm:text-xs text-slate-500">Butterfly Hug</span>
+          <span className="text-[10px] sm:text-xs text-slate-500">{t('butterflyHug')}</span>
         </div>
 
         <div className="flex flex-col items-center gap-3">
@@ -86,14 +88,14 @@ export function TappingGuide() {
           <span className={`text-xs sm:text-sm font-medium transition-colors ${
             activeSide === 'right' ? 'text-violet-300' : 'text-slate-500'
           }`}>
-            Right
+            {t('right')}
           </span>
         </div>
       </div>
 
       {isActive && (
         <p className="text-center text-xs text-slate-400 mt-4">
-          Cross your arms and gently tap alternating shoulders in rhythm
+          {t('crossArms')}
         </p>
       )}
     </div>

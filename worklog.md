@@ -1,30 +1,25 @@
 ---
-Task ID: 1
+Task ID: 2
 Agent: Main
-Task: Build EMDR Therapy Web App with ASMR & Bilateral Stimulation
+Task: Add i18n, cloud save, scoring, goals, Apple UI overhaul
 
 Work Log:
-- Researched EMDR therapy extensively across 11 search queries covering: 8-phase protocol, bilateral stimulation types, SUD/VOC scales, butterfly hug technique, safe place visualization, eye movement speed (1 Hz standard, faster = better), self-administered EMDR safety, children/adolescent adaptations, ASMR + binaural beats integration
-- Read detailed pages on bilateral stimulation guide, SUD/VOC scales, and home BLS tools
-- Designed and built complete EMDR web application with:
-  - Web Audio API procedural audio engine (no external files needed)
-  - 7 ambient sound types: Rain, Ocean, Forest, Creek, Wind, White Noise, Binaural Beats (4Hz theta)
-  - 4 BLS modes: Visual (eye tracking dot), Audio (alternating L/R tones), Butterfly Hug (tapping guide), Combined
-  - 5 session types: Quick Calm, Butterfly Hug, Breathe & Reset (4-7-8 breathing), Safe Place (guided visualization), BLS Only
-  - SUD Scale (0-10) for tracking distress levels
-  - Configurable BPM (30-120), tone frequency (100-800Hz), duration (1-20 min)
-  - Canvas-based eye tracker with trail effects
-  - Breathing circle animation with 4-7-8 pattern
-  - Butterfly hug visual guide with alternating hand animations
-  - Safe place rotating guided prompts
-  - Full mobile + desktop responsive design
-  - Dark calming UI with violet/indigo theme
-  - Safety disclaimer for responsible use
-- Fixed all lint errors (React hooks strict mode compliance)
-- Verified all 4 screens via agent-browser: Welcome, Setup, Session, Complete
+- Created full i18n system with 120+ translation keys in 3 languages (English, Russian, Hebrew)
+- Built I18nProvider context with localStorage persistence and RTL support for Hebrew
+- Added language selector on welcome screen with flag icons
+- Created progress store with Zustand persist (localStorage) for: total points, level, streak, session history, goals
+- Implemented scoring system: points per session (duration-based + SUD reduction bonuses + streak bonuses), level thresholds
+- Built goals system with 5 goal types: total sessions, weekly sessions, SUD target, streak, total minutes
+- Added cloud save/load via API routes (Prisma/SQLite): POST /api/save, GET /api/load with token-based access
+- Complete Apple-quality UI overhaul: glass morphism cards, spring animations, refined typography, multi-layered gradient background, rounded corners, better spacing
+- Updated all 6 EMDR components to use i18n translations
+- Full end-to-end verification via agent-browser: all 3 languages, setup → session → complete flow, cloud save, goals screen
 
 Stage Summary:
-- Built production-ready EMDR bilateral stimulation web app
-- All audio generated procedurally via Web Audio API (rain, ocean, forest, creek, wind, white noise, binaural beats)
-- Clean lint, no errors, all screens functional
-- Files: src/app/page.tsx, src/lib/audio-engine.ts, src/lib/emdr-engine.ts, src/lib/emdr-store.ts, src/components/emdr/ (6 components)
+- 3 languages fully translated: English, Russian, Hebrew (with RTL)
+- Language persisted in localStorage, selectable on welcome screen
+- Progress (points, level, streak, history) persisted in localStorage via Zustand persist
+- Cloud save with unique tokens via /api/save and /api/load
+- 5 goal types with progress bars and completion tracking
+- Apple-style UI: glass cards, spring animations, refined gradients, better typography
+- All lint errors resolved, all screens verified working

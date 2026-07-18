@@ -30,7 +30,7 @@ interface EMDRState {
   currentSUD: number; // 0-10
 
   // UI State
-  currentStep: 'welcome' | 'setup' | 'session' | 'complete';
+  currentStep: 'welcome' | 'setup' | 'session' | 'complete' | 'goals';
   isPaused: boolean;
   showInfo: boolean;
 
