@@ -570,7 +570,7 @@ function BottomNavLink({ step, labelKey, icon }: { step: string; labelKey: strin
   );
 }
 
-const GITHUB_REPO = 'https://github.com/z-user/inner-calm';
+const GITHUB_REPO = 'https://github.com/roman-ryzenadvanced/inner-calm';
 
 function FooterText() {
   const { t } = useT();
