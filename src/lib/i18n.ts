@@ -24,6 +24,7 @@ const t: Record<Lang, Record<string, string>> = {
     beginSession: 'Begin Session',
     disclaimer: 'Important: This tool provides bilateral stimulation for stress relief and nervous system calming. It is not a substitute for professional EMDR therapy. If you have complex trauma, PTSD, or dissociative symptoms, please work with a licensed EMDR therapist. Safe for all ages when used for general stress relief.',
     footer: 'Bilateral stimulation tool for stress relief. Not a substitute for professional therapy.',
+    credits: 'Open Source on GitHub',
 
     // Language
     language: 'Language',
@@ -213,6 +214,7 @@ const t: Record<Lang, Record<string, string>> = {
     beginSession: 'Начать Сессию',
     disclaimer: 'Важно: Этот инструмент обеспечивает билатеральную стимуляцию для снятия стресса и успокоения нервной системы. Он не заменяет профессиональную терапию EMDR. Если у вас сложная травма, ПТСР или диссоциативные симптомы, пожалуйста, работайте с лицензированным терапевтом EMDR. Безопасно для всех возрастов при использовании для общего снятия стресса.',
     footer: 'Инструмент билатеральной стимуляции для снятия стресса. Не заменяет профессиональную терапию.',
+    credits: 'Открытый исходный код на GitHub',
 
     // Language
     language: 'Язык',
@@ -402,6 +404,7 @@ const t: Record<Lang, Record<string, string>> = {
     beginSession: 'התחל סשן',
     disclaimer: 'חשוב: כלי זה מספק גירוי דו-צדדי להפחתת מתח והרגעת מערכת העצבים. הוא אינו תחליף לטיפול EMDR מקצועי. אם יש לכם טראומה מורכבת, הפרעת דחק פוסט-טראומטית, או תסמינים דיסוציאטיביים, אנא פנו למטפל EMDR מוסמך. בטוח לכל הגילאים כאשר משמש להפחתת מתח כללית.',
     footer: 'כלי גירוי דו-צדדי להפחתת מתח. אינו מחליף טיפול מקצועי.',
+    credits: 'קוד פתוח ב-GitHub',
 
     // Language
     language: 'שפה',
